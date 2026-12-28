@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#0b1120"/>
+  <rect x="0" y="0" width="800" height="6" fill="#0891b2"/>
+  <rect x="56" y="54" width="112" height="30" rx="4" fill="#0891b2"/>
+  <text x="112" y="74" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">02 · 机场排行</text>
+  <text x="56" y="138" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="36" font-weight="800" fill="#f8fafc">多维评分基准对比</text>
+  <text x="56" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#94a3b8">公开权重 · 可筛选状态 · 定期复核</text>
+  <g transform="translate(56, 224)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect width="688" height="162" rx="6" fill="#111a2e" stroke="#26354f" stroke-width="1.5"/>
+    <text x="28" y="46" font-size="16" font-weight="600" fill="#e2e8f0">稳定性 35%</text>
+    <rect x="158" y="31" width="490" height="18" rx="9" fill="#1e293b"/>
+    <rect x="158" y="31" width="435" height="18" rx="9" fill="#2563eb"/>
+    <text x="28" y="88" font-size="16" font-weight="600" fill="#e2e8f0">速度体验 25%</text>
+    <rect x="158" y="73" width="490" height="18" rx="9" fill="#1e293b"/>
+    <rect x="158" y="73" width="388" height="18" rx="9" fill="#0891b2"/>
+    <text x="28" y="130" font-size="16" font-weight="600" fill="#e2e8f0">性价比 25%</text>
+    <rect x="158" y="115" width="490" height="18" rx="9" fill="#1e293b"/>
+    <rect x="158" y="115" width="415" height="18" rx="9" fill="#38bdf8"/>
+  </g>
+</svg>

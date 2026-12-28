@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#0b1120"/>
+  <rect x="0" y="0" width="800" height="6" fill="#d97706"/>
+  <rect x="56" y="54" width="112" height="30" rx="4" fill="#d97706"/>
+  <text x="112" y="74" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">05 · 使用教程</text>
+  <text x="56" y="138" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="36" font-weight="800" fill="#f8fafc">多平台分步配置指南</text>
+  <text x="56" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#94a3b8">Windows · macOS · iOS · Android · 排查</text>
+  <g transform="translate(56, 232)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect width="154" height="136" rx="6" fill="#111a2e" stroke="#26354f" stroke-width="1.5"/>
+    <text x="20" y="42" font-size="22" font-weight="800" fill="#fbbf24">01</text>
+    <text x="20" y="80" font-size="17" font-weight="700" fill="#f8fafc">获取订阅</text>
+    <text x="20" y="108" font-size="13" fill="#94a3b8">妥善保管令牌</text>
+    <g transform="translate(178, 0)">
+      <rect width="154" height="136" rx="6" fill="#111a2e" stroke="#26354f" stroke-width="1.5"/>
+      <text x="20" y="42" font-size="22" font-weight="800" fill="#fbbf24">02</text>
+      <text x="20" y="80" font-size="17" font-weight="700" fill="#f8fafc">导入客户端</text>
+      <text x="20" y="108" font-size="13" fill="#94a3b8">同步节点列表</text>
+    </g>
+    <g transform="translate(356, 0)">
+      <rect width="154" height="136" rx="6" fill="#111a2e" stroke="#26354f" stroke-width="1.5"/>
+      <text x="20" y="42" font-size="22" font-weight="800" fill="#fbbf24">03</text>
+      <text x="20" y="80" font-size="17" font-weight="700" fill="#f8fafc">规则分流</text>
+      <text x="20" y="108" font-size="13" fill="#94a3b8">国内直连省流</text>
+    </g>
+    <g transform="translate(534, 0)">
+      <rect width="154" height="136" rx="6" fill="#d97706"/>
+      <text x="20" y="42" font-size="22" font-weight="800" fill="#fef3c7">04</text>
+      <text x="20" y="80" font-size="17" font-weight="700" fill="#ffffff">验证连通</text>
+      <text x="20" y="108" font-size="13" fill="#fffbeb">测速与排错</text>
+    </g>
+  </g>
+</svg>

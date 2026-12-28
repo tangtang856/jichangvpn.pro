@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="sel-t sel-d">
+  <title id="sel-t">首选机场推荐VPN 四步理性选购流程图</title>
+  <desc id="sel-d">2×2 卡片布局展示明确场景、核对线路倍率、短周期试用与定期复核状态四个选购步骤。</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="60%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111d38"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0" y1="0" x2="800" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="card4Grad" x1="0" y1="0" x2="328" y2="146" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e293b" opacity="0.85"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="24" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bgGrad)"/>
+  <rect width="800" height="450" fill="url(#dotGrid)"/>
+  <rect width="800" height="5" fill="url(#topBar)"/>
+
+  <!-- Soft decorative radial glow -->
+  <circle cx="670" cy="70" r="110" fill="#2563eb" opacity="0.14" filter="url(#glow)"/>
+  <circle cx="130" cy="400" r="100" fill="#0891b2" opacity="0.10" filter="url(#glow)"/>
+
+  <!-- Header -->
+  <g transform="translate(56, 36)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="0" y="0" width="128" height="24" rx="4" fill="#172554" stroke="#2563eb" stroke-width="1"/>
+    <circle cx="14" cy="12" r="3.5" fill="#38bdf8"/>
+    <text x="26" y="16.5" font-size="11.5" font-weight="700" fill="#93c5fd">SELECTION GUIDE</text>
+
+    <text x="0" y="58" font-size="27" font-weight="800" fill="#ffffff" letter-spacing="0.5">理性选择机场节点的四个步骤</text>
+    <text x="688" y="55" text-anchor="end" font-size="13" fill="#94a3b8">先评估场景，再按月验证稳定性</text>
+  </g>
+
+  <!-- Step connector arrows (subtle) -->
+  <path d="M 384 186 L 414 186" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 407 180 L 415 186 L 407 192" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M 384 344 L 414 344" stroke="#818cf8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 407 338 L 415 344 L 407 350" fill="none" stroke="#818cf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Card 01 -->
+  <g transform="translate(56, 118)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect width="322" height="136" rx="8" fill="#111a2e" stroke="#26354f" stroke-width="1.5"/>
+    <rect x="0" y="0" width="5" height="136" rx="2.5" fill="#38bdf8"/>
+    <rect x="22" y="20" width="44" height="44" rx="8" fill="#0c2d48" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="44" y="49" text-anchor="middle" font-size="17" font-weight="800" fill="#38bdf8">01</text>
+
+    <text x="82" y="40" font-size="19" font-weight="700" fill="#f8fafc">明确使用场景</text>
+    <text x="82" y="61" font-size="12" fill="#38bdf8" font-weight="600">DEMAND &amp; TRAFFIC</text>
+
+    <text x="24" y="92" font-size="12.5" fill="#cbd5e1">区分浏览、办公、影音与设备数量，</text>
+    <text x="24" y="114" font-size="12.5" fill="#94a3b8">先估月流量，避免为闲置配额多付费。</text>
+  </g>
+
+  <!-- Card 02 -->
+  <g transform="translate(422, 118)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect width="322" height="136" rx="8" fill="#111a2e" stroke="#26354f" stroke-width="1.5"/>
+    <rect x="0" y="0" width="5" height="136" rx="2.5" fill="#06b6d4"/>
+    <rect x="22" y="20" width="44" height="44" rx="8" fill="#083344" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <text x="44" y="49" text-anchor="middle" font-size="17" font-weight="800" fill="#22d3ee">02</text>
+
+    <text x="82" y="40" font-size="19" font-weight="700" fill="#f8fafc">核对线路与倍率</text>
+    <text x="82" y="61" font-size="12" fill="#22d3ee" font-weight="600">LINE &amp; MULTIPLIER</text>
+
+    <text x="24" y="92" font-size="12.5" fill="#cbd5e1">确认直连、中转或 IEPL/IPLC 专线，</text>
+    <text x="24" y="114" font-size="12.5" fill="#94a3b8">折算主力节点倍率及协议兼容性。</text>
+  </g>
+
+  <!-- Card 03 -->
+  <g transform="translate(56, 276)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect width="322" height="136" rx="8" fill="#111a2e" stroke="#26354f" stroke-width="1.5"/>
+    <rect x="0" y="0" width="5" height="136" rx="2.5" fill="#818cf8"/>
+    <rect x="22" y="20" width="44" height="44" rx="8" fill="#1e1b4b" stroke="#818cf8" stroke-opacity="0.55"/>
+    <text x="44" y="49" text-anchor="middle" font-size="17" font-weight="800" fill="#a5b4fc">03</text>
+
+    <text x="82" y="40" font-size="19" font-weight="700" fill="#f8fafc">短周期先试用</text>
+    <text x="82" y="61" font-size="12" fill="#a5b4fc" font-weight="600">MONTHLY TRIAL</text>
+
+    <text x="24" y="92" font-size="12.5" fill="#cbd5e1">优先低门槛月付测试晚高峰波动，</text>
+    <text x="24" y="114" font-size="12.5" fill="#94a3b8">未验证本地网络前不急于大额年付。</text>
+  </g>
+
+  <!-- Card 04 (Highlighted Primary Action Card) -->
+  <g transform="translate(422, 276)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect width="322" height="136" rx="8" fill="url(#card4Grad)" stroke="#60a5fa" stroke-width="1.5"/>
+    <rect x="22" y="20" width="44" height="44" rx="8" fill="#ffffff"/>
+    <text x="44" y="49" text-anchor="middle" font-size="17" font-weight="800" fill="#1d4ed8">04</text>
+
+    <text x="82" y="40" font-size="19" font-weight="700" fill="#ffffff">定期复核状态</text>
+    <text x="82" y="61" font-size="12" fill="#bfdbfe" font-weight="600">BACKUP &amp; REVIEW</text>
+
+    <text x="24" y="92" font-size="12.5" fill="#eff6ff">留意维护公告并定期备份订阅配置，</text>
+    <text x="24" y="114" font-size="12.5" fill="#dbeafe">建议保留轻量备选，降低中断风险。</text>
+  </g>
+
+  <!-- Bottom subtle caption -->
+  <text x="400" y="434" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5" fill="#64748b">jichangvpn.pro · 理性选型方法论示意</text>
+</svg>

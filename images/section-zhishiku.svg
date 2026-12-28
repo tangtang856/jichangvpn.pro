@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#0b1120"/>
+  <rect x="0" y="0" width="800" height="6" fill="#059669"/>
+  <rect x="56" y="54" width="106" height="30" rx="4" fill="#059669"/>
+  <text x="109" y="74" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">04 · 知识库</text>
+  <text x="56" y="138" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="36" font-weight="800" fill="#f8fafc">协议、线路与基础概念</text>
+  <text x="56" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#94a3b8">通俗易懂的术语百科与常见问题汇总</text>
+  <g transform="translate(56, 232)" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect width="156" height="140" rx="6" fill="#111a2e" stroke="#26354f" stroke-width="1.5"/>
+    <text x="20" y="48" font-size="19" font-weight="700" fill="#60a5fa">订阅</text>
+    <text x="20" y="82" font-size="14" fill="#94a3b8">配置同步链接</text>
+    <text x="20" y="106" font-size="14" fill="#94a3b8">与更新规则</text>
+    <g transform="translate(177, 0)">
+      <rect width="156" height="140" rx="6" fill="#111a2e" stroke="#26354f" stroke-width="1.5"/>
+      <text x="20" y="48" font-size="19" font-weight="700" fill="#38bdf8">协议</text>
+      <text x="20" y="82" font-size="14" fill="#94a3b8">SS / VMess</text>
+      <text x="20" y="106" font-size="14" fill="#94a3b8">VLESS / Trojan</text>
+    </g>
+    <g transform="translate(354, 0)">
+      <rect width="156" height="140" rx="6" fill="#111a2e" stroke="#26354f" stroke-width="1.5"/>
+      <text x="20" y="48" font-size="19" font-weight="700" fill="#a78bfa">倍率</text>
+      <text x="20" y="82" font-size="14" fill="#94a3b8">流量计费系数</text>
+      <text x="20" y="106" font-size="14" fill="#94a3b8">与重置周期</text>
+    </g>
+    <g transform="translate(531, 0)">
+      <rect width="157" height="140" rx="6" fill="#2563eb"/>
+      <text x="20" y="48" font-size="19" font-weight="700" fill="#ffffff">FAQ</text>
+      <text x="20" y="82" font-size="14" fill="#dbeafe">高频疑问</text>
+      <text x="20" y="106" font-size="14" fill="#dbeafe">快速解答</text>
+    </g>
+  </g>
+</svg>

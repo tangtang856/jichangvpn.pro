@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="zh-CN" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>使用教程：30 篇 Windows/macOS/iOS/Android 节点配置指南 | jichangvpn.pro</title>
+  <meta name="description" content="汇总 30 篇机场节点使用教程，涵盖 Clash Verge Rev、v2rayN、Shadowrocket、sing-box、OpenWrt、旁路由、Apple TV 及故障排查。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://jichangvpn.pro/jiaocheng/index.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="sitemap" href="../sitemap.xml">
+  <meta name="theme-color" content="#0b1120">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="jichangvpn.pro">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="使用教程：30 篇 Windows/macOS/iOS/Android 节点配置指南 | jichangvpn.pro">
+  <meta property="og:description" content="汇总 30 篇机场节点使用教程，涵盖 Clash Verge Rev、v2rayN、Shadowrocket、sing-box、OpenWrt、旁路由、Apple TV 及故障排查。">
+  <meta property="og:url" content="https://jichangvpn.pro/jiaocheng/index.html">
+  <meta property="og:image" content="https://jichangvpn.pro/images/section-jiaocheng.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="使用教程：30 篇 Windows/macOS/iOS/Android 节点配置指南 | jichangvpn.pro">
+  <meta name="twitter:description" content="汇总 30 篇机场节点使用教程，涵盖 Clash Verge Rev、v2rayN、Shadowrocket、sing-box、OpenWrt、旁路由、Apple TV 及故障排查。">
+  <meta name="twitter:image" content="https://jichangvpn.pro/images/section-jiaocheng.svg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"使用教程 - 30 篇多平台指南","url":"https://jichangvpn.pro/jiaocheng/index.html"}</script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+  <header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html" aria-label="jichangvpn.pro 返回首页">
+      <img src="../favicon.svg" alt="jichangvpn.pro 标志" width="26" height="26">
+      <span>jichangvpn.pro</span>
+      <span class="site-brand-sub">机场节点索引</span>
+    </a>
+    <nav class="primary-nav" aria-label="主导航">
+      <a href="../index.html">首页</a><a href="../tuijian/index.html">机场推荐</a><a href="../paihang/index.html">机场排行</a><a href="../ceping/index.html">机场测评</a><a href="../zhishiku/index.html">知识库</a><a href="../jiaocheng/index.html" aria-current="page">使用教程</a><a href="../boke/index.html">博客文章</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn contact-nav-btn" data-open-contact aria-haspopup="dialog" aria-controls="contact-modal" aria-label="联络我们">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+        <span>联络我们</span>
+      </button>
+      <a class="icon-btn" href="../search.html" aria-label="站内搜索">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+        <span>搜索</span>
+      </a>
+      <button type="button" class="icon-btn menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="展开导航菜单">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        <span>菜单</span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="移动端导航">
+    <ul class="mobile-nav-list">
+      <li><a href="../index.html">首页</a></li><li><a href="../tuijian/index.html">机场推荐</a></li><li><a href="../paihang/index.html">机场排行</a></li><li><a href="../ceping/index.html">机场测评</a></li><li><a href="../zhishiku/index.html">知识库</a></li><li><a href="../jiaocheng/index.html" aria-current="page">使用教程</a></li><li><a href="../boke/index.html">博客文章</a></li>
+    </ul>
+    <div class="mobile-drawer-secondary">
+      <a href="../about.html">关于我们</a>
+      <a href="../contact.html">联系反馈</a>
+      <a href="../privacy.html">隐私说明</a>
+      <a href="../categories.html">分类归档</a>
+      <a href="../tags.html">标签索引</a>
+    </div>
+  </div>
+</header>
+  <main id="main-content">
+    
+  <section class="section-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑导航">
+        <ol><li><a href="../index.html">首页</a></li><li><span aria-current="page">使用教程</span></li></ol>
+      </nav>
+      <div class="section-hero-grid">
+        <div>
+          <span class="badge badge-amber">使用教程</span>
+          <h1>使用教程：30 篇多平台节点配置与故障排查指南</h1>
+          <p class="section-hero-desc">覆盖 Windows、macOS、iOS、Android、路由器/TV 与常见故障排查，共 30 篇分步图文指南，按平台快速直达。</p>
+          <div class="section-stats">
+            <span>教程总数：30 篇</span>
+            <span>分类分组：8 组</span>
+            <span><a href="dingyue-lianjie-anquan-yuchangjian-paicuo.html">快速排错清单 →</a></span>
+          </div>
+        </div>
+        <div class="section-hero-media">
+          <img src="../images/section-jiaocheng.svg" alt="使用教程栏目插图" width="800" height="450" loading="eager">
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="container">
+    <div class="content-layout">
+      <div>
+        <div class="filter-bar" style="justify-content:flex-start;gap:0.5rem;">
+          <span class="muted-text" style="font-size:0.84rem;font-weight:700;">按分类跳转：</span>
+          <a class="tag-pill" href="#cat-0">Windows 教程 (7)</a><a class="tag-pill" href="#cat-1">macOS 教程 (6)</a><a class="tag-pill" href="#cat-2">移动端教程 (1)</a><a class="tag-pill" href="#cat-3">故障排查 (1)</a><a class="tag-pill" href="#cat-4">iOS 教程 (5)</a><a class="tag-pill" href="#cat-5">Android 教程 (4)</a><a class="tag-pill" href="#cat-6">路由器与 TV (4)</a><a class="tag-pill" href="#cat-7">故障排查与进阶 (2)</a>
+        </div>
+
+        
+        <section id="cat-0" style="margin-bottom:2.1rem;scroll-margin-top:80px;">
+          <h2 style="margin:0 0 0.85rem;font-size:1.25rem;padding:0 0 0.35rem 0.65rem;border-left:4px solid var(--brand);border-bottom:1px solid var(--border);">
+            Windows 教程 <span class="muted-text" style="font-weight:500;">（7 篇）</span>
+          </h2>
+          <div class="grid-2">
+            
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">Windows 教程</span>
+                  <time datetime="2026-12-25">2026-12-25</time>
+                </div>
+                <h3 class="card-title"><a href="windows-kehuduan-peizhi-jiaocheng.html">Windows 订阅导入与分流规则配置入门教程</a></h3>
+                <p class="card-excerpt">按步骤完成 Windows 桌面端订阅导入与规则分流设置，避免误开全局模式造成国内网站变慢或流量浪费。</p>
+                <div class="card-footer">
+                  <a href="windows-kehuduan-peizhi-jiaocheng.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">Windows 教程</span>
+                  <time datetime="2026-12-27">2026-12-27</time>
+                </div>
+                <h3 class="card-title"><a href="windows-clash-verge-rev-rumen.html">Windows Clash Verge Rev 安装、导入订阅与开机自启教程</a></h3>
+                <p class="card-excerpt">详解 Windows 平台 Clash Verge Rev 从下载校验、导入订阅到开启系统代理的完整流程。</p>
+                <div class="card-footer">
+                  <a href="windows-clash-verge-rev-rumen.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">Windows 教程</span>
+                  <time datetime="2026-12-22">2026-12-22</time>
+                </div>
+                <h3 class="card-title"><a href="windows-v2rayn-peizhi-jiaocheng.html">Windows v2rayN 导入订阅、路由分流与测速教程</a></h3>
+                <p class="card-excerpt">面向习惯轻量工具的用户，梳理 v2rayN 订阅分组、绕过大陆规则与真连接测速步骤。</p>
+                <div class="card-footer">
+                  <a href="windows-v2rayn-peizhi-jiaocheng.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">Windows 教程</span>
+                  <time datetime="2026-12-17">2026-12-17</time>
+                </div>
+                <h3 class="card-title"><a href="windows-sing-box-jichu-shiyong.html">Windows 使用 sing-box 客户端导入配置基础指南</a></h3>
+                <p class="card-excerpt">介绍 sing-box 图形客户端导入订阅、配置基础规则集与查看日志的方法。</p>
+                <div class="card-footer">
+                  <a href="windows-sing-box-jichu-shiyong.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">Windows 教程</span>
+                  <time datetime="2026-12-11">2026-12-11</time>
+                </div>
+                <h3 class="card-title"><a href="windows-tun-moshi-kaiqi-zhuyi.html">Windows 开启虚拟网卡（TUN）模式步骤与冲突排查</a></h3>
+                <p class="card-excerpt">说明何时需要 TUN 模式、服务模式安装注意事项及与虚拟机/杀毒软件冲突解决。</p>
+                <div class="card-footer">
+                  <a href="windows-tun-moshi-kaiqi-zhuyi.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">Windows 教程</span>
+                  <time datetime="2026-12-06">2026-12-06</time>
+                </div>
+                <h3 class="card-title"><a href="windows-xitong-daili-cankao-xiufu.html">Windows 强制关闭客户端后无法上网？一键恢复代理设置</a></h3>
+                <p class="card-excerpt">当异常关机或进程崩溃导致断网时，快速重置 Windows 系统代理残留。</p>
+                <div class="card-footer">
+                  <a href="windows-xitong-daili-cankao-xiufu.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">Windows 教程</span>
+                  <time datetime="2026-12-01">2026-12-01</time>
+                </div>
+                <h3 class="card-title"><a href="windows-zhongduan-git-curl-daili.html">Windows 终端（PowerShell/CMD）与 Git 临时走代理教程</a></h3>
+                <p class="card-excerpt">解决浏览器已正常但 Git clone、pip、npm 或 curl 仍超时的常见问题。</p>
+                <div class="card-footer">
+                  <a href="windows-zhongduan-git-curl-daili.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="cat-1" style="margin-bottom:2.1rem;scroll-margin-top:80px;">
+          <h2 style="margin:0 0 0.85rem;font-size:1.25rem;padding:0 0 0.35rem 0.65rem;border-left:4px solid var(--brand);border-bottom:1px solid var(--border);">
+            macOS 教程 <span class="muted-text" style="font-weight:500;">（6 篇）</span>
+          </h2>
+          <div class="grid-2">
+            
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">macOS 教程</span>
+                  <time datetime="2026-12-24">2026-12-24</time>
+                </div>
+                <h3 class="card-title"><a href="macos-kehuduan-peizhi-jiaocheng.html">macOS 节点客户端安装、订阅更新与系统代理设置</a></h3>
+                <p class="card-excerpt">针对 Apple Silicon 与 Intel Mac 用户，梳理安装、订阅同步与权限设置中最容易卡住的几个细节。</p>
+                <div class="card-footer">
+                  <a href="macos-kehuduan-peizhi-jiaocheng.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">macOS 教程</span>
+                  <time datetime="2026-11-25">2026-11-25</time>
+                </div>
+                <h3 class="card-title"><a href="macos-clash-verge-rev-anzhuang.html">macOS Clash Verge Rev 安装、解决“已损坏”提示与订阅导入</a></h3>
+                <p class="card-excerpt">完整演示 Apple Silicon/Intel Mac 安装客户端、处理系统安全提示与导入订阅流程。</p>
+                <div class="card-footer">
+                  <a href="macos-clash-verge-rev-anzhuang.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">macOS 教程</span>
+                  <time datetime="2026-11-20">2026-11-20</time>
+                </div>
+                <h3 class="card-title"><a href="macos-system-proxy-yu-quanxian.html">macOS 系统代理与增强模式区别及网络权限排查</a></h3>
+                <p class="card-excerpt">帮 Mac 用户理解系统网络设置中代理勾选状态、辅助工具权限与断网恢复步骤。</p>
+                <div class="card-footer">
+                  <a href="macos-system-proxy-yu-quanxian.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">macOS 教程</span>
+                  <time datetime="2026-11-14">2026-11-14</time>
+                </div>
+                <h3 class="card-title"><a href="macos-zhongduan-brew-git-daili.html">macOS 终端、Homebrew 与 Git 配置代理实操步骤</a></h3>
+                <p class="card-excerpt">提供可复制的 macOS zsh 临时代理命令，让包管理与代码拉取更顺畅。</p>
+                <div class="card-footer">
+                  <a href="macos-zhongduan-brew-git-daili.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">macOS 教程</span>
+                  <time datetime="2026-11-09">2026-11-09</time>
+                </div>
+                <h3 class="card-title"><a href="macos-surge-stash-peizhi-rumen.html">macOS 使用 Stash/通用规则客户端导入与更新策略</a></h3>
+                <p class="card-excerpt">总结 macOS 规则型客户端导入订阅、配置分组测速与自动更新周期的通用方法。</p>
+                <div class="card-footer">
+                  <a href="macos-surge-stash-peizhi-rumen.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">macOS 教程</span>
+                  <time datetime="2026-11-04">2026-11-04</time>
+                </div>
+                <h3 class="card-title"><a href="macos-mian-ganrao-shijian-tongbu.html">macOS 自动校时与 DNS 缓存刷新教程：解决握手失败</a></h3>
+                <p class="card-excerpt">针对 macOS 休眠唤醒后偶发 TLS/VMess 超时或域名解析陈旧的快速修复方法。</p>
+                <div class="card-footer">
+                  <a href="macos-mian-ganrao-shijian-tongbu.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="cat-2" style="margin-bottom:2.1rem;scroll-margin-top:80px;">
+          <h2 style="margin:0 0 0.85rem;font-size:1.25rem;padding:0 0 0.35rem 0.65rem;border-left:4px solid var(--brand);border-bottom:1px solid var(--border);">
+            移动端教程 <span class="muted-text" style="font-weight:500;">（1 篇）</span>
+          </h2>
+          <div class="grid-2">
+            
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">移动端教程</span>
+                  <time datetime="2026-12-26">2026-12-26</time>
+                </div>
+                <h3 class="card-title"><a href="ios-android-yidongduan-shiyong-jiaocheng.html">iOS 与 Android 移动端使用教程：省电、分流与切换节点</a></h3>
+                <p class="card-excerpt">移动端与桌面端最大的差异在于省电策略与 Wi-Fi/蜂窝网络频繁切换。掌握这几点设置，手机体验会稳很多。</p>
+                <div class="card-footer">
+                  <a href="ios-android-yidongduan-shiyong-jiaocheng.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="cat-3" style="margin-bottom:2.1rem;scroll-margin-top:80px;">
+          <h2 style="margin:0 0 0.85rem;font-size:1.25rem;padding:0 0 0.35rem 0.65rem;border-left:4px solid var(--brand);border-bottom:1px solid var(--border);">
+            故障排查 <span class="muted-text" style="font-weight:500;">（1 篇）</span>
+          </h2>
+          <div class="grid-2">
+            
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">故障排查</span>
+                  <time datetime="2026-12-27">2026-12-27</time>
+                </div>
+                <h3 class="card-title"><a href="dingyue-lianjie-anquan-yuchangjian-paicuo.html">订阅连接失败排查清单：DNS、时间同步与节点测速步骤</a></h3>
+                <p class="card-excerpt">遇到订阅更新报错或节点全部超时时，不要急着反复重装软件。按这 5 个步骤逐一排查，通常 3 分钟内就能定位原因。</p>
+                <div class="card-footer">
+                  <a href="dingyue-lianjie-anquan-yuchangjian-paicuo.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="cat-4" style="margin-bottom:2.1rem;scroll-margin-top:80px;">
+          <h2 style="margin:0 0 0.85rem;font-size:1.25rem;padding:0 0 0.35rem 0.65rem;border-left:4px solid var(--brand);border-bottom:1px solid var(--border);">
+            iOS 教程 <span class="muted-text" style="font-weight:500;">（5 篇）</span>
+          </h2>
+          <div class="grid-2">
+            
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">iOS 教程</span>
+                  <time datetime="2026-10-29">2026-10-29</time>
+                </div>
+                <h3 class="card-title"><a href="ios-shadowrocket-rumen-peizhi.html">iOS Shadowrocket（小火箭）订阅导入与分流规则入门</a></h3>
+                <p class="card-excerpt">面向 iPhone/iPad 新手，讲解扫码/粘贴导入订阅、选择配置模式与更新节点。</p>
+                <div class="card-footer">
+                  <a href="ios-shadowrocket-rumen-peizhi.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">iOS 教程</span>
+                  <time datetime="2026-10-24">2026-10-24</time>
+                </div>
+                <h3 class="card-title"><a href="ios-shadowrocket-dingyue-zidingyi.html">iOS 小火箭开启自动更新订阅与省电优化设置</a></h3>
+                <p class="card-excerpt">减少手动更新频率、降低后台频繁测速导致的电量消耗与流量浪费。</p>
+                <div class="card-footer">
+                  <a href="ios-shadowrocket-dingyue-zidingyi.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">iOS 教程</span>
+                  <time datetime="2026-10-18">2026-10-18</time>
+                </div>
+                <h3 class="card-title"><a href="ios-anxu-lianjie-zidong-qiehuan.html">iOS 设置「按需连接」：出门切 5G 与回家 Wi-Fi 更省心</a></h3>
+                <p class="card-excerpt">利用客户端按需规则控制特定 Wi-Fi 或蜂窝网络下自动连接/断开代理。</p>
+                <div class="card-footer">
+                  <a href="ios-anxu-lianjie-zidong-qiehuan.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">iOS 教程</span>
+                  <time datetime="2026-10-13">2026-10-13</time>
+                </div>
+                <h3 class="card-title"><a href="ios-stash-quanx-peizhi-gaishu.html">iOS Stash 与 Quantumult X 导入订阅通用步骤对比</a></h3>
+                <p class="card-excerpt">比较两款主流 iOS 进阶工具在订阅导入、分流重写与策略组操作上的差异。</p>
+                <div class="card-footer">
+                  <a href="ios-stash-quanx-peizhi-gaishu.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">iOS 教程</span>
+                  <time datetime="2026-10-08">2026-10-08</time>
+                </div>
+                <h3 class="card-title"><a href="ios-neicun-xianzhiduanlian-xiufu.html">iOS 后台代理扩展频繁自动断开怎么办？四步排查</a></h3>
+                <p class="card-excerpt">解决 iPhone 锁屏或打开大型应用后 VPN 图标突然消失的常见原因。</p>
+                <div class="card-footer">
+                  <a href="ios-neicun-xianzhiduanlian-xiufu.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="cat-5" style="margin-bottom:2.1rem;scroll-margin-top:80px;">
+          <h2 style="margin:0 0 0.85rem;font-size:1.25rem;padding:0 0 0.35rem 0.65rem;border-left:4px solid var(--brand);border-bottom:1px solid var(--border);">
+            Android 教程 <span class="muted-text" style="font-weight:500;">（4 篇）</span>
+          </h2>
+          <div class="grid-2">
+            
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">Android 教程</span>
+                  <time datetime="2026-10-02">2026-10-02</time>
+                </div>
+                <h3 class="card-title"><a href="android-v2rayng-rumen-jiaocheng.html">Android v2rayNG 导入订阅、绕过大陆与节点测速教程</a></h3>
+                <p class="card-excerpt">手把手教安卓手机用户完成 v2rayNG 安装、导入订阅、配置路由规则与测试。</p>
+                <div class="card-footer">
+                  <a href="android-v2rayng-rumen-jiaocheng.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">Android 教程</span>
+                  <time datetime="2026-09-27">2026-09-27</time>
+                </div>
+                <h3 class="card-title"><a href="android-clash-meta-peizhi-zhinan.html">Android Clash Meta（Mihomo）客户端导入与分流设置</a></h3>
+                <p class="card-excerpt">讲解安卓端 Clash 兼容客户端导入 Profile、配置自动更新与分流面板切换。</p>
+                <div class="card-footer">
+                  <a href="android-clash-meta-peizhi-zhinan.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">Android 教程</span>
+                  <time datetime="2026-09-22">2026-09-22</time>
+                </div>
+                <h3 class="card-title"><a href="android-houtai-baohuo-shengdian.html">Android 锁屏就断网？允许后台运行与电池优化白名单设置</a></h3>
+                <p class="card-excerpt">解决各大安卓定制系统激进杀后台导致锁屏几分钟代理失效的问题。</p>
+                <div class="card-footer">
+                  <a href="android-houtai-baohuo-shengdian.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">Android 教程</span>
+                  <time datetime="2026-09-16">2026-09-16</time>
+                </div>
+                <h3 class="card-title"><a href="android-yingyong-fenceng-daili.html">Android 开启「分应用代理」教程：只让指定 App 走节点</a></h3>
+                <p class="card-excerpt">介绍分应用白名单/黑名单机制，既能省流量又能彻底避免银行/国内 App 受影响。</p>
+                <div class="card-footer">
+                  <a href="android-yingyong-fenceng-daili.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="cat-6" style="margin-bottom:2.1rem;scroll-margin-top:80px;">
+          <h2 style="margin:0 0 0.85rem;font-size:1.25rem;padding:0 0 0.35rem 0.65rem;border-left:4px solid var(--brand);border-bottom:1px solid var(--border);">
+            路由器与 TV <span class="muted-text" style="font-weight:500;">（4 篇）</span>
+          </h2>
+          <div class="grid-2">
+            
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">路由器与 TV</span>
+                  <time datetime="2026-09-11">2026-09-11</time>
+                </div>
+                <h3 class="card-title"><a href="openwrt-passwall-rumen-peizhi.html">OpenWrt 路由器 PassWall 基础订阅与分流设置思路</a></h3>
+                <p class="card-excerpt">梳理软路由或支持 OpenWrt 固件的设备导入节点订阅、局域网分流与安全注意事项。</p>
+                <div class="card-footer">
+                  <a href="openwrt-passwall-rumen-peizhi.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">路由器与 TV</span>
+                  <time datetime="2026-09-05">2026-09-05</time>
+                </div>
+                <h3 class="card-title"><a href="pangluyou-jichang-shezhi-yaodian.html">家庭旁路由透明代理设置思路与避坑提醒</a></h3>
+                <p class="card-excerpt">解释旁路由架构中网关、DNS 指向与防断网回退的常见规划要点。</p>
+                <div class="card-footer">
+                  <a href="pangluyou-jichang-shezhi-yaodian.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">路由器与 TV</span>
+                  <time datetime="2026-08-31">2026-08-31</time>
+                </div>
+                <h3 class="card-title"><a href="apple-tv-yu-zhineng-dianshi-peizhi.html">Apple TV 与智能电视配置代理观看 4K 影音的常见方法</a></h3>
+                <p class="card-excerpt">对比在电视端直接装客户端与通过局域网旁路由/共享代理两种主流方式。</p>
+                <div class="card-footer">
+                  <a href="apple-tv-yu-zhineng-dianshi-peizhi.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">路由器与 TV</span>
+                  <time datetime="2026-08-26">2026-08-26</time>
+                </div>
+                <h3 class="card-title"><a href="juyuwang-gongxiang-daili-gei-shouji.html">电脑开代理后共享给局域网手机或平板的设置步骤</a></h3>
+                <p class="card-excerpt">无需在多台设备重复安装配置，临时通过同一 Wi-Fi 共享本地代理端口。</p>
+                <div class="card-footer">
+                  <a href="juyuwang-gongxiang-daili-gei-shouji.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="cat-7" style="margin-bottom:2.1rem;scroll-margin-top:80px;">
+          <h2 style="margin:0 0 0.85rem;font-size:1.25rem;padding:0 0 0.35rem 0.65rem;border-left:4px solid var(--brand);border-bottom:1px solid var(--border);">
+            故障排查与进阶 <span class="muted-text" style="font-weight:500;">（2 篇）</span>
+          </h2>
+          <div class="grid-2">
+            
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">故障排查与进阶</span>
+                  <time datetime="2026-08-20">2026-08-20</time>
+                </div>
+                <h3 class="card-title"><a href="gengxin-geodata-guizeji-jiaocheng.html">定期更新 GeoIP / GeoSite 分流规则集：修复国内误走代理</a></h3>
+                <p class="card-excerpt">教读者在主流客户端中一键刷新规则数据库，解决新域名分流不准确的问题。</p>
+                <div class="card-footer">
+                  <a href="gengxin-geodata-guizeji-jiaocheng.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <div class="card-body">
+                <div class="card-meta">
+                  <span class="badge badge-amber">故障排查与进阶</span>
+                  <time datetime="2026-08-15">2026-08-15</time>
+                </div>
+                <h3 class="card-title"><a href="jichang-ri-zhi-baocuo-daima-sudu.html">看懂客户端日志常见报错：timeout、EOF、rejected 快速定位</a></h3>
+                <p class="card-excerpt">对照 5 条最常见英文日志提示，快速判断故障是时间、证书、套餐还是线路问题。</p>
+                <div class="card-footer">
+                  <a href="jichang-ri-zhi-baocuo-daima-sudu.html">查看步骤 →</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+      <div class="sidebar-sticky">
+  <aside class="sidebar" aria-label="侧边栏导航与检索">
+    <section class="widget">
+      <h2 class="widget-title">站内搜索</h2>
+      <form class="search-form" action="../search.html" method="get" role="search">
+        <label class="sr-only" for="sidebar-search-input">搜索文章、品牌与教程</label>
+        <input id="sidebar-search-input" class="search-input" type="search" name="q" placeholder="搜索品牌、专线、教程..." autocomplete="off">
+        <button class="btn btn-primary" type="submit" style="padding:0.45rem 0.85rem;font-size:0.86rem;">搜索</button>
+      </form>
+    </section>
+    <section class="widget">
+      <h2 class="widget-title">栏目导航</h2>
+      <ul class="widget-list">
+        <li><a href="../tuijian/index.html"><span>机场推荐</span><span class="count-badge">15 品牌</span></a></li>
+        <li><a href="../paihang/index.html"><span>机场排行</span><span class="count-badge">15 条</span></a></li>
+        <li><a href="../ceping/index.html"><span>机场测评</span><span class="count-badge">15 篇</span></a></li>
+        <li><a href="../zhishiku/index.html"><span>知识库</span><span class="count-badge">4 篇</span></a></li>
+        <li><a href="../jiaocheng/index.html" style="color:var(--brand);font-weight:700;"><span>使用教程</span><span class="count-badge">30 篇</span></a></li>
+        <li><a href="../boke/index.html"><span>博客文章</span><span class="count-badge">100 篇</span></a></li>
+      </ul>
+    </section>
+    <section class="widget">
+      <h2 class="widget-title">热门品牌（按榜单序）</h2>
+      <ul class="widget-list">
+        <li><a href="../ceping/breezenet.html"><span>#1 微风网络 Breezenet</span><span class="count-badge">¥8</span></a></li><li><a href="../ceping/muguang.html"><span>#2 暮光网络</span><span class="count-badge">¥20</span></a></li><li><a href="../ceping/feimaoyun.html"><span>#3 飞猫云</span><span class="count-badge">¥7</span></a></li><li><a href="../ceping/dalaoyun.html"><span>#4 大佬云</span><span class="count-badge">¥18</span></a></li><li><a href="../ceping/wuyou.html"><span>#5 无忧</span><span class="count-badge">¥19</span></a></li>
+      </ul>
+    </section>
+    <section class="widget">
+      <h2 class="widget-title">常用工具入口</h2>
+      <ul class="widget-list">
+        <li><a href="../paihang/index.html">完整 15 品牌对比表</a></li>
+        <li><a href="../zhishiku/changjian-wenti-faq.html">常见问题 FAQ</a></li>
+        <li><a href="../jiaocheng/dingyue-lianjie-anquan-yuchangjian-paicuo.html">连接失败五步排查</a></li>
+      </ul>
+    </section>
+  </aside>
+</div>
+    </div>
+  </div>
+  </main>
+  <footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="../index.html">jichangvpn.pro</a>
+        <p class="footer-desc">围绕「首选机场推荐VPN」整理机场节点基础知识、15 个收录品牌对比、100 篇经验文章与 30 篇多端使用教程。纯 HTML + 原生 CSS，秒开加载。</p>
+      </div>
+      <div class="footer-col">
+        <h2>主要栏目</h2>
+        <ul class="footer-links">
+          <li><a href="../tuijian/index.html">机场推荐</a></li>
+          <li><a href="../paihang/index.html">机场排行</a></li>
+          <li><a href="../ceping/index.html">机场测评</a></li>
+          <li><a href="../zhishiku/index.html">知识库</a></li>
+          <li><a href="../jiaocheng/index.html">使用教程</a></li>
+          <li><a href="../boke/index.html">博客文章</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>检索与归档</h2>
+        <ul class="footer-links">
+          <li><a href="../categories.html">分类归档</a></li>
+          <li><a href="../tags.html">标签索引</a></li>
+          <li><a href="../search.html">站内搜索</a></li>
+          <li><a href="../sitemap.xml">站点地图</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>站点说明</h2>
+        <ul class="footer-links">
+          <li><a href="../about.html">关于我们</a></li>
+          <li><a href="../contact.html">联系反馈</a></li>
+          <li><a href="../privacy.html">隐私说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 jichangvpn.pro · 仅作信息整理与学习参考</span>
+      <span>提醒：请遵守所在地区法律法规，理性评估网络服务风险。</span>
+    </div>
+  </div>
+</footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

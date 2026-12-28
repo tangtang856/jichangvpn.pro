@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" fill="#0b1120"/>
+  <rect x="0" y="0" width="800" height="6" fill="#4f46e5"/>
+  <rect x="56" y="54" width="112" height="30" rx="4" fill="#4f46e5"/>
+  <text x="112" y="74" text-anchor="middle" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="700" fill="#ffffff">03 · 机场测评</text>
+  <text x="56" y="138" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="36" font-weight="800" fill="#f8fafc">线路与体验测评档案</text>
+  <text x="56" y="178" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#94a3b8">协议支持 · 套餐细则 · 晚高峰观察</text>
+  <g transform="translate(56, 224)">
+    <rect width="688" height="162" rx="6" fill="#111a2e" stroke="#26354f" stroke-width="1.5"/>
+    <line x1="36" y1="60" x2="652" y2="60" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="36" y1="100" x2="652" y2="100" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
+    <polyline points="40,126 130,96 225,108 320,68 420,82 520,48 648,40" fill="none" stroke="#38bdf8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="130" cy="96" r="5" fill="#38bdf8"/>
+    <circle cx="320" cy="68" r="5" fill="#60a5fa"/>
+    <circle cx="520" cy="48" r="5" fill="#38bdf8"/>
+    <circle cx="648" cy="40" r="6" fill="#22d3ee"/>
+    <text x="36" y="34" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" fill="#94a3b8">连通性与响应稳定性观察曲线（示意）</text>
+  </g>
+</svg>
